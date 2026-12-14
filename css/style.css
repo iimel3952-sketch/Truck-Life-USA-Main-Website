@@ -1,1 +1,7 @@
-body{background:#0f0f0f;color:#fff;font-family:Arial;margin:24px}a{color:#7cc4ff}nav a{margin-right:14px}
+*{box-sizing:border-box}body{margin:0;background:#0f0f0f;color:#fff;font-family:Arial,sans-serif}
+header{position:sticky;top:0;background:#111;padding:16px 24px;border-bottom:1px solid #333;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header h1{margin:0;font-size:28px;letter-spacing:1px}nav a{color:#fff;text-decoration:none;margin-right:16px;font-weight:bold}nav a:hover{color:#ff3b30}
+main{max-width:1100px;margin:auto;padding:32px 20px}.hero{background:linear-gradient(135deg,#1a1a2e,#143c78,#3b1d5a);padding:56px 28px;border-radius:20px;text-align:center}
+.hero h2{font-size:44px;margin:0 0 12px}.btn{display:inline-block;background:#ff0000;color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:bold;margin:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:28px}.card{background:#1c1c1c;border:1px solid #333;border-radius:16px;padding:24px}.card a{color:#7cc4ff}
+footer{padding:28px;text-align:center;color:#aaa;border-top:1px solid #333}
